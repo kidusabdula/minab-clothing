@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MapPin } from "lucide-react";
+import { VersaLabsCredit } from "./versalabs-credit";
 
 const footerLinks = {
   shop: [
@@ -65,6 +66,7 @@ export default function Footer() {
             <p className="text-sm text-muted-foreground text-center sm:text-right">
               Demo storefront. Not the label&rsquo;s official shop.
             </p>
+            <VersaLabsCredit className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground" />
           </div>
         </div>
       </div>
